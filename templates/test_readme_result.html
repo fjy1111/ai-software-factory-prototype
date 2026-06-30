@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>测试用例和 README 生成结果</title>
+</head>
+<body>
+    <h1>测试用例和 README 生成结果</h1>
+
+    <p>记录编号：{{ record.id }}</p>
+    <p>创建时间：{{ record.created_at }}</p>
+
+    <hr>
+
+    <h2>一、用户原始需求</h2>
+    <pre>{{ record.user_requirement }}</pre>
+
+    <hr>
+
+    <h2>二、测试用例</h2>
+    <pre>{{ record.test_cases }}</pre>
+
+    <hr>
+
+    <h2>三、README 草稿</h2>
+    <pre>{{ record.readme_result }}</pre>
+
+    <hr>
+
+    <h2>四、本次测试用例生成 Prompt</h2>
+    <pre>{{ test_prompt }}</pre>
+
+    <hr>
+
+    <h2>五、本次 README 生成 Prompt</h2>
+    <pre>{{ readme_prompt }}</pre>
+
+    <br>
+
+    <a href="/">返回首页</a> |
+    <a href="/history">查看历史记录</a> |
+    <a href="/records/{{ record.id }}">查看完整详情</a>
+</body>
+</html>

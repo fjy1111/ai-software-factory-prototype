@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>LangGraph 流水线生成结果</title>
+</head>
+<body>
+    <h1>LangGraph 流水线生成结果</h1>
+
+    <p>记录编号：{{ record.id }}</p>
+    <p>创建时间：{{ record.created_at }}</p>
+
+    <hr>
+
+    <h2>一、用户原始需求</h2>
+    <pre>{{ record.user_requirement }}</pre>
+
+    <hr>
+
+    <h2>二、需求分析结果</h2>
+    <pre>{{ record.requirement_analysis }}</pre>
+
+    <hr>
+
+    <h2>三、功能模块设计</h2>
+    <pre>{{ record.module_design }}</pre>
+
+    <hr>
+
+    <h2>四、数据库设计</h2>
+    <pre>{{ record.database_design }}</pre>
+
+    <hr>
+
+    <h2>五、后端接口设计</h2>
+    <pre>{{ record.api_design }}</pre>
+
+    <hr>
+
+    <h2>六、前端页面设计</h2>
+    <pre>{{ record.page_design }}</pre>
+
+    <hr>
+
+    <h2>七、代码草稿</h2>
+    <pre>{{ record.code_result }}</pre>
+
+    <hr>
+
+    <h2>八、测试用例</h2>
+    <pre>{{ record.test_cases }}</pre>
+
+    <hr>
+
+    <h2>九、README 草稿</h2>
+    <pre>{{ record.readme_result }}</pre>
+
+    <br>
+
+    <a href="/">返回首页</a> |
+    <a href="/history">查看历史记录</a> |
+    <a href="/records/{{ record.id }}">查看完整详情</a>
+</body>
+</html>

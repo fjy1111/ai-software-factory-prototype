@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>代码草稿生成结果</title>
+</head>
+<body>
+    <h1>代码草稿生成结果</h1>
+
+    <p>记录编号：{{ record.id }}</p>
+    <p>创建时间：{{ record.created_at }}</p>
+
+    <hr>
+
+    <h2>一、用户原始需求</h2>
+    <pre>{{ record.user_requirement }}</pre>
+
+    <hr>
+
+    <h2>二、代码生成结果</h2>
+    <pre>{{ record.code_result }}</pre>
+
+    <hr>
+
+    <h2>三、本次代码生成使用的 Prompt</h2>
+    <pre>{{ code_prompt }}</pre>
+
+    <br>
+    <form action="/generate-test-readme/{{ record.id }}" method="post">
+    <button type="submit">继续生成测试用例和 README</button>
+    </form>
+
+    <br>
+
+    <a href="/">返回首页</a> |
+    <a href="/history">查看历史记录</a> |
+    <a href="/records/{{ record.id }}">查看完整详情</a>
+</body>
+</html>

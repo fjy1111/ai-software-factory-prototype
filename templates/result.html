@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>需求分析结果</title>
+</head>
+<body>
+    <h1>需求分析结果</h1>
+
+    <h2>一、用户原始需求</h2>
+    <pre>{{ record.user_requirement }}</pre>
+
+    <hr>
+
+    <h2>二、发送给 DeepSeek 的 Prompt</h2>
+    <pre>{{ prompt }}</pre>
+
+    <hr>
+
+    <h2>三、DeepSeek 需求分析结果</h2>
+    <pre>{{ record.requirement_analysis }}</pre>
+
+    <hr>
+
+    <p>记录编号：{{ record.id }}</p>
+    <p>创建时间：{{ record.created_at }}</p>
+
+    <form action="/generate-design/{{ record.id }}" method="post">
+        <button type="submit">继续生成系统设计</button>
+    </form>
+
+    <br>
+
+    <a href="/">返回首页</a> |
+    <a href="/history">查看历史记录</a>
+</body>
+</html>

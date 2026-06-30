@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>AI 软件工厂原型系统</title>
+</head>
+<body>
+    <h1>AI 软件工厂原型系统</h1>
+
+    <p>
+        输入一个软件需求，系统会调用 DeepSeek 进行需求分析，
+        并将结果保存到 MySQL。
+    </p>
+
+   <form method="post">
+    <p>请输入软件需求：</p>
+
+    <textarea
+        name="user_requirement"
+        rows="10"
+        cols="90"
+        placeholder="例如：我要做一个图书管理系统，支持添加图书、查看图书列表、搜索图书、借阅图书、归还图书。"
+        required
+    ></textarea>
+
+    <br><br>
+
+    <button type="submit" formaction="/analyze">
+        分步模式：先生成需求分析
+    </button>
+
+    <button type="submit" formaction="/graph-generate">
+        LangGraph 一键生成完整方案
+    </button>
+</form>
+
+    <br>
+
+    <a href="/history">查看历史记录</a>
+</body>
+</html>

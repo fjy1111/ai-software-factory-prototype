@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>历史记录</title>
+</head>
+<body>
+    <h1>历史需求分析记录</h1>
+
+    <a href="/">返回首页</a>
+
+    <hr>
+
+    {% if records %}
+        {% for record in records %}
+            <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 15px;">
+                <p><strong>记录编号：</strong>{{ record.id }}</p>
+                <p><strong>创建时间：</strong>{{ record.created_at }}</p>
+
+                <p><strong>用户需求：</strong></p>
+                <pre>{{ record.user_requirement }}</pre>
+
+                <p><strong>需求分析结果：</strong></p>
+                <pre>{{ record.requirement_analysis }}</pre>
+
+                <a href="/records/{{ record.id }}">查看完整详情</a>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>暂无历史记录。</p>
+    {% endif %}
+</body>
+</html>
